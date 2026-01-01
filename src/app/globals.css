@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-playfair), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --color-rose-burned: #D68C98;
+  --color-wine-soft: #8C3A48;
+  --color-nude: #F5E6E0;
+  --color-off-white: #FAF9F6;
+  --color-gold-matte: #C5A065;
+  --color-graphite: #2C2C2C;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-off-white);
+  color: var(--color-graphite);
+  font-feature-settings: "kern" 1, "liga" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-nude);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-rose-burned);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-wine-soft);
+}
+
+/* Seleção de texto */
+::selection {
+  background-color: var(--color-rose-burned);
+  color: white;
+}
+
+::-moz-selection {
+  background-color: var(--color-rose-burned);
+  color: white;
+}
+
+/* Swiper pagination personalizada */
+.swiper-pagination-bullet {
+  background-color: rgba(214, 140, 152, 0.5) !important;
+  opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: var(--color-rose-burned) !important;
+}
